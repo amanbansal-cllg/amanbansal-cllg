@@ -3,7 +3,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Aman Bansal: data science student, MLOps in practice" />
 
-<img src="assets/typing.svg" width="100%" alt="Ops lead on a rooftop-solar forecasting pipeline; CI, Kubernetes, drift monitoring and retraining; Rebuilding ML maths from scratch in NumPy; Sharpening DSA in C++ one sliding window at a time" />
+<img src="assets/typing.svg" width="100%" alt="Ops lead on a rooftop-solar forecasting pipeline; Built the ML service behind JanCare-AI, an OPD queue manager; Forecast hospital demand with ARIMA, Prophet, XGBoost and LSTMs; Rebuilding ML maths from scratch in NumPy; Sharpening DSA in C++ one sliding window at a time" />
 
 <a href="https://github.com/amanbansal-cllg"><img src="https://img.shields.io/badge/GitHub-Follow-F59E0B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Follow on GitHub" /></a>
 <a href="https://www.linkedin.com/in/aman-bansal-95a454320/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2DD4BF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
@@ -17,7 +17,7 @@
 
 <div align="center"><img src="assets/notebook.svg" width="100%" alt="A notebook about me. Focus: MLOps, forecasting and data quality. Now: Ops lead on a rooftop-solar forecasting pipeline. Practising: ML maths from scratch in NumPy and DSA in C++." /></div>
 
-<img src="assets/sec-flagship.svg" width="100%" alt="Flagship project" />
+<img src="assets/sec-flagship.svg" width="100%" alt="Flagship projects" />
 
 <div align="center">
 
@@ -30,6 +30,33 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 <a href="https://github.com/amanbansal-cllg/G120_MP003_Rooftop-Solar-Energy-Lucknow-/blob/main/PROBLEM.md"><img src="https://img.shields.io/badge/Read-Problem_statement-2DD4BF?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0D1117" alt="Problem statement" /></a>
 
 `Python` `pandas` `scikit-learn` `MLflow` `DVC` `pytest` `GitHub Actions` `FastAPI` `Kubernetes`
+
+<br/>
+
+<a href="https://github.com/amanbansal-cllg/JanCare-AI"><img src="assets/jancare.svg" width="100%" alt="JanCare-AI: hospital OPD booking and queue management with AI. My part is the ML service: crowd forecast, symptom triage, emergency safety layer and wait-time prediction." /></a>
+
+A hospital OPD booking and queue system, built as a team with [YashBansal26](https://github.com/YashBansal26).<br/>
+My part is the **ML service**: the crowd forecast, symptom triage in English, Hindi and Hinglish, the emergency safety layer and wait-time prediction.<br/>
+<sub>All results are measured on synthetic demo data, as the project itself states.</sub>
+
+<a href="https://github.com/amanbansal-cllg/JanCare-AI"><img src="https://img.shields.io/badge/Source-GitHub-F59E0B?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="JanCare-AI source code" /></a>
+<a href="https://github.com/amanbansal-cllg/JanCare-AI/tree/main/ml_service"><img src="https://img.shields.io/badge/ML_service-Code-2DD4BF?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117" alt="JanCare-AI ML service code" /></a>
+
+`Python` `FastAPI` `scikit-learn` `pandas` `Random Forest` `TF-IDF`
+
+</div>
+
+<img src="assets/sec-more.svg" width="100%" alt="More projects" />
+
+<div align="center">
+
+<a href="https://github.com/amanbansal-cllg/Hospital-OPD-Time-Series-Analysis"><img src="assets/hospital.svg" width="100%" alt="Hospital OPD Demand Forecasting: a year of outpatient visits forecast with ARIMA, SARIMA, Prophet, XGBoost, LSTM, GRU and a Temporal Fusion Transformer" /></a>
+
+Built with [YashBansal26](https://github.com/YashBansal26). My part: the EDA and cleaning, the forecasting models and the report.
+
+<a href="https://github.com/amanbansal-cllg/Hospital-OPD-Time-Series-Analysis"><img src="https://img.shields.io/badge/Notebook-GitHub-F59E0B?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=0D1117" alt="Hospital OPD notebook" /></a>
+
+`statsmodels` `Prophet` `XGBoost` `PyTorch` `Darts` `scikit-learn`
 
 </div>
 
@@ -46,11 +73,11 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 
 <img src="assets/sec-toolbox.svg" width="100%" alt="Toolbox" />
 
-<div align="center"><img src="assets/periodic.svg" width="100%" alt="Toolbox: Python, C++, NumPy, pandas, Jupyter, scikit-learn, MLflow, DVC, pytest, GitHub Actions, Git, FastAPI, Docker, Kubernetes" /></div>
+<div align="center"><img src="assets/periodic.svg" width="100%" alt="Toolbox: Python, C++, NumPy, pandas, Jupyter, scikit-learn, XGBoost, PyTorch, statsmodels, Prophet, MLflow, FastAPI, DVC, pytest, GitHub Actions, Git, Docker, Kubernetes" /></div>
 
 <img src="assets/sec-array.svg" width="100%" alt="Solar array" />
 
-<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 47 contributions in the last year" /></div>
+<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 82 contributions in the last year" /></div>
 
 <details>
 <summary><b>Plain-text version</b></summary>
@@ -59,8 +86,9 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 - **Who:** Aman Bansal, a computer science student on the data science track.
 - **Focus:** MLOps, forecasting and data quality.
 - **Now:** Ops lead on [Rooftop Solar Energy Forecasting](https://github.com/amanbansal-cllg/G120_MP003_Rooftop-Solar-Energy-Lucknow-), a team MLOps project.
+- **Also built:** the ML service of [JanCare-AI](https://github.com/amanbansal-cllg/JanCare-AI), and the EDA, models and report of [Hospital OPD Demand Forecasting](https://github.com/amanbansal-cllg/Hospital-OPD-Time-Series-Analysis), both with YashBansal26.
 - **Practice:** [43 LeetCode problems in C++](https://github.com/amanbansal-cllg/LEETCODE) and [3 ML building blocks from scratch](https://github.com/amanbansal-cllg/TensorTonic-Solutions).
-- **Tools:** Python, C++, NumPy, pandas, Jupyter, scikit-learn, MLflow, DVC, pytest, GitHub Actions, Git, FastAPI, Docker, Kubernetes.
+- **Tools:** Python, C++, NumPy, pandas, Jupyter, scikit-learn, XGBoost, PyTorch, statsmodels, Prophet, MLflow, FastAPI, DVC, pytest, GitHub Actions, Git, Docker, Kubernetes.
 
 </details>
 

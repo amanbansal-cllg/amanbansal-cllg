@@ -295,7 +295,8 @@ def header():
 # ------------------------------------------------------------------- typing
 TYPING = [
     "Ops lead on a rooftop-solar forecasting pipeline",
-    "CI, Kubernetes, drift monitoring and retraining",
+    "Built the ML service behind JanCare-AI, an OPD queue manager",
+    "Forecast hospital demand with ARIMA, Prophet, XGBoost and LSTMs",
     "Rebuilding ML maths from scratch in NumPy",
     "Sharpening DSA in C++ one sliding window at a time",
 ]
@@ -382,7 +383,7 @@ def notebook():
     rows = [
         ("focus", "MLOps, forecasting and data quality"),
         ("now", "Ops lead on a rooftop-solar forecasting pipeline (team of 4)"),
-        ("my lane", "CI on every push, Kubernetes deploys, drift monitoring, retraining"),
+        ("built", "the ML service of JanCare-AI and an OPD demand forecasting study"),
         ("practising", "ML maths from scratch in NumPy, and DSA in C++"),
         ("believes", "a model is only as good as the checks on its data"),
     ]
@@ -500,6 +501,118 @@ def solar():
                "Aman is the Ops lead.")
 
 
+# ------------------------------------------------------------------ jancare
+JANCARE_REPO = "JanCare-AI"
+HOSPITAL_REPO = "Hospital-OPD-Time-Series-Analysis"
+TEAMMATE = "YashBansal26"
+
+
+def jancare():
+    W, H = 1200, 556
+    GREEN, RED = "#4ADE80", "#F87171"
+    b = [card(W, H)]
+    b.append(mono(48, 72, "FLAGSHIP  /  TEAM PROJECT  /  ML SERVICE BY ME", 15, TEAL, 600, extra='letter-spacing="2.5"'))
+    b.append(text(46, 124, "JanCare-AI", 46, TEXT, 800, extra='letter-spacing="-0.5"'))
+    b.append(text(48, 166, "Hospital OPD booking and queues, with AI", 25, TEXT, 600))
+    b.append(text(48, 208, "Patients book a slot, see how crowded it will be and how long", 19, MUTED))
+    b.append(text(48, 235, "they will wait. I built the Python service that predicts both.", 19, MUTED))
+    x = 48
+    for lab, col in (("FastAPI", TEAL), ("scikit-learn", TEAL), ("English / Hindi / Hinglish", AMBER)):
+        c, w = chip(x, 262, lab, col, 16, 16, 40)
+        b.append(c)
+        x += w + 12
+    # a day of predicted crowding, slot by slot
+    b.append('<rect x="640" y="40" width="512" height="270" rx="12" fill="%s" stroke="%s"/>' % (SURF, LINE))
+    b.append(mono(660, 70, "tomorrow's OPD, slot by slot (illustration)", 14, MUTED))
+    x = 1132
+    for lab, col in (("packed", RED), ("busy", SUN), ("quiet", GREEN)):
+        x -= len(lab) * 7.9
+        b.append(mono(x, 96, lab, 13, MUTED))
+        b.append('<circle cx="%.0f" cy="92" r="5" fill="%s"/>' % (x - 11, col))
+        x -= 34
+    base = 270
+    hs = [70, 128, 168, 150, 92, 58, 112, 160, 120]
+    labs = ["9a", "10a", "11a", "12p", "1p", "2p", "3p", "4p", "5p"]
+    for i, h in enumerate(hs):
+        x = 660 + i * 54
+        col = GREEN if h < 100 else (SUN if h < 140 else RED)
+        b.append('<rect x="%d" y="%d" width="40" height="%d" rx="6" fill="%s" fill-opacity="0.85">'
+                 '<animate attributeName="height" values="%d;%d;%d" dur="4s" begin="%.1fs" repeatCount="indefinite"/>'
+                 '<animate attributeName="y" values="%d;%d;%d" dur="4s" begin="%.1fs" repeatCount="indefinite"/></rect>'
+                 % (x, base - h, h, col, h, h - 12, h, i * 0.3, base - h, base - h + 12, base - h, i * 0.3))
+        b.append(mono(x + 20, base + 22, labs[i], 13, MUTED, 500, "middle"))
+    b.append('<line x1="660" y1="%d" x2="1132" y2="%d" stroke="%s" stroke-width="1.5"/>' % (base, base, LINE))
+    bx = 660 + hs.index(min(hs)) * 54 + 20
+    b.append('<g><rect x="%d" y="163" width="88" height="22" rx="11" fill="%s" stroke="%s" stroke-opacity="0.7"/>' % (bx - 44, BG, GREEN)
+             + mono(bx, 178, "best slot", 13, GREEN, 700, "middle")
+             + '<path d="M%d,189 l-6,0 l6,9 l6,-9 z" fill="%s"/>' % (bx, GREEN)
+             + '<animateTransform attributeName="transform" type="translate" values="0 0;0 6;0 0" dur="1.6s" repeatCount="indefinite"/></g>')
+    # what the service does
+    b.append(mono(48, 352, "WHAT THE ML SERVICE DOES", 14, MUTED, 600, extra='letter-spacing="2.5"'))
+    b.append(mono(1152, 352, "measured on synthetic demo data", 14, MUTED, 500, "end"))
+    tiles = [("CROWD FORECAST", "35%", "lower error than the baseline"),
+             ("SYMPTOM TRIAGE", "94%", "right department in the top 3"),
+             ("EMERGENCY LAYER", "22 / 22", "red-flag cases caught"),
+             ("WAIT TIME", "39%", "better than a fixed 8-min rule")]
+    tw = (1104 - 3 * 18) / 4.0
+    for i, (lab, num, sub) in enumerate(tiles):
+        x = 48 + i * (tw + 18)
+        b.append('<rect x="%.0f" y="368" width="%.0f" height="112" rx="12" fill="%s" fill-opacity="0.07" stroke="%s" stroke-opacity="0.6" stroke-width="1.5">'
+                 '<animate attributeName="fill-opacity" values="0.07;0.18;0.07;0.07" keyTimes="0;0.1;0.2;1" dur="8s" begin="%ds" repeatCount="indefinite"/></rect>'
+                 % (x, tw, TEAL, TEAL, i * 2))
+        b.append(mono(x + 18, 394, lab, 13, TEAL, 600, extra='letter-spacing="1.5"'))
+        b.append(text(x + 18, 440, num, 40, AMBER, 800))
+        b.append(text(x + 18, 464, sub, 15, MUTED))
+    b.append('<rect x="48" y="498" width="1104" height="38" rx="10" fill="%s" fill-opacity="0.08" stroke="%s" stroke-opacity="0.6" stroke-width="1.5"/>' % (TEAL, TEAL))
+    b.append(mono(68, 522, "Built as a team with %s. The numbers come from the project's own tests on synthetic data." % TEAMMATE, 14, TEAL, 600))
+    return svg(W, H, "".join(b), label="JanCare-AI: hospital OPD booking and queue management with AI, a team project with %s. "
+               "Aman built the ML service: crowd forecast (35%% lower error than the baseline), symptom triage (94%% top-3), "
+               "an emergency safety layer (22 of 22 red-flag cases caught) and wait-time prediction (39%% better than a fixed rule), "
+               "all measured on synthetic demo data." % TEAMMATE)
+
+
+# ----------------------------------------------------------------- hospital
+def hospital():
+    W, H = 1200, 304
+    rnd = random.Random(11)
+    b = [card(W, H)]
+    b.append(mono(48, 62, "TIME SERIES  /  TEAM PROJECT  /  EDA, MODELS, REPORT", 14, TEAL, 600, extra='letter-spacing="2.5"'))
+    b.append(text(46, 106, "Hospital OPD Demand Forecasting", 32, TEXT, 800, extra='letter-spacing="-0.5"'))
+    b.append(text(48, 142, "A year of outpatient visits across six departments, forecast", 18, MUTED))
+    b.append(text(48, 167, "with classical, ML and deep-learning models on one holdout.", 18, MUTED))
+    x = 48
+    for lab in ("ARIMA / SARIMA", "Prophet", "XGBoost", "LSTM / GRU", "TFT"):
+        c, w = chip(x, 190, lab, TEAL, 14, 12, 30)
+        b.append(c)
+        x += w + 8
+    b.append(mono(48, 262, "365 days, 3,650 clinic hours, scored on the last 73 days", 14, MUTED))
+    # history, then forecast against what really happened
+    b.append('<rect x="640" y="36" width="512" height="232" rx="12" fill="%s" stroke="%s"/>' % (SURF, LINE))
+    b.append(mono(660, 64, "daily OPD visits (illustration)", 14, MUTED))
+    n, split = 74, 56
+
+    def val(i, noise):
+        return 168 - 0.3 * i - 28 * math.sin(2 * math.pi * i / 7.0) + noise
+
+    xs = [660 + i * 472.0 / (n - 1) for i in range(n)]
+    actual = [(xs[i], val(i, rnd.uniform(-10, 10))) for i in range(n)]
+    fc = [actual[split - 1]] + [(xs[i], val(i, rnd.uniform(-4, 4))) for i in range(split, n)]
+    upper = [(px, py - 7 - k * 0.9) for k, (px, py) in enumerate(fc)]
+    lower = [(px, py + 7 + k * 0.9) for k, (px, py) in enumerate(fc)]
+    b.append('<path d="%s" fill="none" stroke="%s" stroke-width="2.5" stroke-linejoin="round"/>' % (smooth(actual[:split]), TEAL))
+    b.append('<path d="%s" fill="none" stroke="%s" stroke-width="2" stroke-opacity="0.4" stroke-linejoin="round"/>' % (smooth(actual[split - 1:]), TEAL))
+    b.append('<polygon points="%s" fill="%s" opacity="0.14"/>' % (" ".join("%.1f,%.1f" % pt for pt in upper + lower[::-1]), AMBER))
+    b.append('<path d="%s" fill="none" stroke="%s" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0">'
+             '<animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.5;1" dur="6s" repeatCount="indefinite"/></path>' % (smooth(fc), AMBER))
+    sx = xs[split - 1]
+    b.append('<line x1="%.0f" y1="82" x2="%.0f" y2="232" stroke="%s" stroke-dasharray="4 6"/>' % (sx, sx, MUTED))
+    b.append(mono(sx - 12, 252, "history", 13, TEAL, 600, "end"))
+    b.append(mono(sx + 12, 252, "forecast", 13, AMBER, 600))
+    return svg(W, H, "".join(b), label="Hospital OPD Demand Forecasting, a team project with %s: a year of outpatient visits across six "
+               "departments forecast with ARIMA, SARIMA, Prophet, XGBoost, LSTM, GRU and a Temporal Fusion Transformer, scored on a "
+               "73-day holdout. Aman worked on the EDA, the models and the report." % TEAMMATE)
+
+
 # ----------------------------------------------------------- practice cards
 def leetcode(lc):
     W, H = 590, 310
@@ -529,7 +642,8 @@ def leetcode(lc):
     for key, col in (("easy", TEAL), ("medium", AMBER), ("hard", "#F87171")):
         seg = bw * lc[key] / total if total else 0
         if seg:
-            b.append('<rect x="%.1f" y="%d" width="%.1f" height="12" rx="6" fill="%s"/>' % (x, by, max(seg - 3, 6), col))
+            sw = max(seg - 3, 12)
+            b.append('<rect x="%.1f" y="%d" width="%.1f" height="12" rx="6" fill="%s"/>' % (min(x, bx + bw - sw), by, sw, col))
         x += seg
     x = bx
     for key, col in (("easy", TEAL), ("medium", AMBER), ("hard", "#F87171")):
@@ -617,21 +731,23 @@ def tensortonic(tt):
 # ------------------------------------------------------------------ toolbox
 ELEMENTS = [
     # symbol, name, group, still learning?
-    ("Py", "Python", "lang", 0), ("C+", "C++", "lang", 0), ("Np", "NumPy", "data", 0), ("Pd", "pandas", "data", 0),
-    ("Ju", "Jupyter", "data", 0), ("Sk", "scikit-learn", "ml", 0), ("Mf", "MLflow", "ml", 0),
-    ("Dv", "DVC", "ops", 0), ("Pt", "pytest", "ops", 0), ("Ga", "GitHub Actions", "ops", 0), ("Gt", "Git", "ops", 0),
-    ("Fa", "FastAPI", "ops", 1), ("Dk", "Docker", "ops", 1), ("K8", "Kubernetes", "ops", 1),
+    ("Py", "Python", "lang", 0), ("C+", "C++", "lang", 0), ("Np", "NumPy", "data", 0),
+    ("Pd", "pandas", "data", 0), ("Ju", "Jupyter", "data", 0), ("Sk", "scikit-learn", "ml", 0),
+    ("Xg", "XGBoost", "ml", 0), ("To", "PyTorch", "ml", 0), ("St", "statsmodels", "ml", 0),
+    ("Pr", "Prophet", "ml", 0), ("Mf", "MLflow", "ml", 0), ("Fa", "FastAPI", "ops", 0),
+    ("Dv", "DVC", "ops", 0), ("Pt", "pytest", "ops", 0), ("Ga", "GitHub Actions", "ops", 0),
+    ("Gt", "Git", "ops", 0), ("Dk", "Docker", "ops", 1), ("K8", "Kubernetes", "ops", 1),
 ]
 GROUPS = {"lang": ("languages", SUN), "data": ("data", TEAL), "ml": ("modelling", "#A7F3D0"), "ops": ("shipping it", ORANGE)}
 
 
 def periodic():
-    W, H = 1200, 396
+    W, H = 1200, 546
     b = [card(W, H)]
-    tw, th, gap, x0, y0 = 140, 132, 18, 56, 36
+    tw, th, gap, x0, y0 = 140, 132, 18, 135, 36
     for i, (sym, name, grp, learning) in enumerate(ELEMENTS):
         col = GROUPS[grp][1]
-        x, y = x0 + (i % 7) * (tw + gap), y0 + (i // 7) * (th + gap)
+        x, y = x0 + (i % 6) * (tw + gap), y0 + (i // 6) * (th + gap)
         dash = ' stroke-dasharray="6 6"' if learning else ""
         b.append('<rect x="%d" y="%d" width="%d" height="%d" rx="14" fill="%s" fill-opacity="0.07" stroke="%s" stroke-width="1.6" stroke-opacity="0.75"%s>'
                  '<animate attributeName="fill-opacity" values="0.07;0.22;0.07;0.07" keyTimes="0;0.08;0.16;1" dur="7s" begin="%.2fs" repeatCount="indefinite"/></rect>'
@@ -639,7 +755,7 @@ def periodic():
         b.append(mono(x + 14, y + 26, str(i + 1), 13, MUTED))
         b.append(text(x + tw / 2, y + 82, sym, 50, col, 800, anchor="middle"))
         b.append(mono(x + tw / 2, y + 113, name, 14, TEXT, 500, "middle"))
-    ly = y0 + 2 * (th + gap) + 24
+    ly = y0 + 3 * (th + gap) + 24
     x = x0
     for key in ("lang", "data", "ml", "ops"):
         lab, col = GROUPS[key]
@@ -648,7 +764,7 @@ def periodic():
     b.append('<rect x="%d" y="%d" width="14" height="14" rx="4" fill="none" stroke="%s" stroke-width="1.6" stroke-dasharray="3 3"/>' % (x, ly - 12, MUTED)
              + mono(x + 22, ly, "dashed = learning on the job right now", 15, MUTED))
     return svg(W, H, "".join(b), label="Toolbox as a periodic table: " + ", ".join(e[1] for e in ELEMENTS)
-               + ". FastAPI, Docker and Kubernetes are the ones being learned now.")
+               + ". Docker and Kubernetes are the ones being learned now.")
 
 
 # -------------------------------------------------------- contribution array
@@ -769,7 +885,7 @@ def readme(data, total):
 
 <div align="center"><img src="assets/notebook.svg" width="100%%" alt="A notebook about me. Focus: MLOps, forecasting and data quality. Now: Ops lead on a rooftop-solar forecasting pipeline. Practising: ML maths from scratch in NumPy and DSA in C++." /></div>
 
-<img src="assets/sec-flagship.svg" width="100%%" alt="Flagship project" />
+<img src="assets/sec-flagship.svg" width="100%%" alt="Flagship projects" />
 
 <div align="center">
 
@@ -782,6 +898,33 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 %(b_prob)s
 
 `Python` `pandas` `scikit-learn` `MLflow` `DVC` `pytest` `GitHub Actions` `FastAPI` `Kubernetes`
+
+<br/>
+
+<a href="%(jan)s"><img src="assets/jancare.svg" width="100%%" alt="JanCare-AI: hospital OPD booking and queue management with AI. My part is the ML service: crowd forecast, symptom triage, emergency safety layer and wait-time prediction." /></a>
+
+A hospital OPD booking and queue system, built as a team with [%(mate)s](https://github.com/%(mate)s).<br/>
+My part is the **ML service**: the crowd forecast, symptom triage in English, Hindi and Hinglish, the emergency safety layer and wait-time prediction.<br/>
+<sub>All results are measured on synthetic demo data, as the project itself states.</sub>
+
+%(b_jsrc)s
+%(b_jup)s
+
+`Python` `FastAPI` `scikit-learn` `pandas` `Random Forest` `TF-IDF`
+
+</div>
+
+<img src="assets/sec-more.svg" width="100%%" alt="More projects" />
+
+<div align="center">
+
+<a href="%(hosp)s"><img src="assets/hospital.svg" width="100%%" alt="Hospital OPD Demand Forecasting: a year of outpatient visits forecast with ARIMA, SARIMA, Prophet, XGBoost, LSTM, GRU and a Temporal Fusion Transformer" /></a>
+
+Built with [%(mate)s](https://github.com/%(mate)s). My part: the EDA and cleaning, the forecasting models and the report.
+
+%(b_hsrc)s
+
+`statsmodels` `Prophet` `XGBoost` `PyTorch` `Darts` `scikit-learn`
 
 </div>
 
@@ -811,6 +954,7 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 - **Who:** %(name)s, a computer science student on the data science track.
 - **Focus:** MLOps, forecasting and data quality.
 - **Now:** Ops lead on [Rooftop Solar Energy Forecasting](%(solar)s), a team MLOps project.
+- **Also built:** the ML service of [JanCare-AI](%(jan)s), and the EDA, models and report of [Hospital OPD Demand Forecasting](%(hosp)s), both with %(mate)s.
 - **Practice:** [%(solved)d LeetCode problems in C++](%(gh)s/%(leet)s) and [%(nprob)d ML building blocks from scratch](%(gh)s/%(tonic)s).
 - **Tools:** %(tools)s.
 
@@ -831,6 +975,10 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
         "tools": ", ".join(e[1] for e in ELEMENTS),
         "b_src": badge("Source", "GitHub", "F59E0B", "github", solar_url, "Source code"),
         "b_prob": badge("Read", "Problem statement", "2DD4BF", "readthedocs", solar_url + "/blob/main/PROBLEM.md", "Problem statement"),
+        "jan": "%s/%s" % (gh, JANCARE_REPO), "hosp": "%s/%s" % (gh, HOSPITAL_REPO), "mate": TEAMMATE,
+        "b_jsrc": badge("Source", "GitHub", "F59E0B", "github", "%s/%s" % (gh, JANCARE_REPO), "JanCare-AI source code"),
+        "b_jup": badge("ML service", "Code", "2DD4BF", "python", "%s/%s/tree/main/ml_service" % (gh, JANCARE_REPO), "JanCare-AI ML service code"),
+        "b_hsrc": badge("Notebook", "GitHub", "F59E0B", "jupyter", "%s/%s" % (gh, HOSPITAL_REPO), "Hospital OPD notebook"),
     }
     with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write(out)
@@ -841,12 +989,15 @@ def main():
     write("header.svg", header())
     write("typing.svg", typing())
     for i, (slug, title, tag) in enumerate((
-            ("about", "About", "whoami"), ("flagship", "Flagship project", "what I'm building"),
-            ("practice", "Practice log", "reps, counted daily"), ("toolbox", "Toolbox", "the elements I work with"),
-            ("array", "Solar array", "my year of commits"), ("connect", "Say hello", "inbox is open")), 1):
+            ("about", "About", "whoami"), ("flagship", "Flagship projects", "what I've built"),
+            ("more", "More projects", "time series"), ("practice", "Practice log", "reps, counted daily"),
+            ("toolbox", "Toolbox", "the elements I work with"), ("array", "Solar array", "my year of commits"),
+            ("connect", "Say hello", "inbox is open")), 1):
         write("sec-%s.svg" % slug, section(i, title, tag))
     write("notebook.svg", notebook())
     write("solar.svg", solar())
+    write("jancare.svg", jancare())
+    write("hospital.svg", hospital())
     write("leetcode.svg", leetcode(data["leetcode"]))
     write("tensortonic.svg", tensortonic(data["tensortonic"]))
     write("periodic.svg", periodic())
