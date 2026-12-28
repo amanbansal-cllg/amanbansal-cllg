@@ -50,7 +50,7 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 
 <img src="assets/sec-array.svg" width="100%" alt="Solar array" />
 
-<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 44 contributions in the last year" /></div>
+<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 46 contributions in the last year" /></div>
 
 <details>
 <summary><b>Plain-text version</b></summary>
