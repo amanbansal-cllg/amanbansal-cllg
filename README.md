@@ -77,7 +77,7 @@ Built with [YashBansal26](https://github.com/YashBansal26). My part: the EDA and
 
 <img src="assets/sec-array.svg" width="100%" alt="Solar array" />
 
-<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 82 contributions in the last year" /></div>
+<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 83 contributions in the last year" /></div>
 
 <details>
 <summary><b>Plain-text version</b></summary>
