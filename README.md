@@ -37,7 +37,7 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 
 <div align="center">
 
-<a href="https://github.com/amanbansal-cllg/LEETCODE"><img src="assets/leetcode.svg" width="49%" alt="LeetCode in C++: 11 problems solved" /></a>
+<a href="https://github.com/amanbansal-cllg/LEETCODE"><img src="assets/leetcode.svg" width="49%" alt="LeetCode in C++: 43 problems solved" /></a>
 <a href="https://github.com/amanbansal-cllg/TensorTonic-Solutions"><img src="assets/tensortonic.svg" width="49%" alt="TensorTonic: 3 ML building blocks written from scratch in NumPy" /></a>
 
 <sub>These two cards count for themselves. They refresh every day from the repos.</sub>
@@ -50,7 +50,7 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 
 <img src="assets/sec-array.svg" width="100%" alt="Solar array" />
 
-<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 46 contributions in the last year" /></div>
+<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 47 contributions in the last year" /></div>
 
 <details>
 <summary><b>Plain-text version</b></summary>
@@ -59,7 +59,7 @@ I'm the **Ops lead**: CI on every push, the Kubernetes deployment, drift monitor
 - **Who:** Aman Bansal, a computer science student on the data science track.
 - **Focus:** MLOps, forecasting and data quality.
 - **Now:** Ops lead on [Rooftop Solar Energy Forecasting](https://github.com/amanbansal-cllg/G120_MP003_Rooftop-Solar-Energy-Lucknow-), a team MLOps project.
-- **Practice:** [11 LeetCode problems in C++](https://github.com/amanbansal-cllg/LEETCODE) and [3 ML building blocks from scratch](https://github.com/amanbansal-cllg/TensorTonic-Solutions).
+- **Practice:** [43 LeetCode problems in C++](https://github.com/amanbansal-cllg/LEETCODE) and [3 ML building blocks from scratch](https://github.com/amanbansal-cllg/TensorTonic-Solutions).
 - **Tools:** Python, C++, NumPy, pandas, Jupyter, scikit-learn, MLflow, DVC, pytest, GitHub Actions, Git, FastAPI, Docker, Kubernetes.
 
 </details>
