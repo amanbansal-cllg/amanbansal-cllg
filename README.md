@@ -64,7 +64,7 @@ Built with [YashBansal26](https://github.com/YashBansal26). My part: the EDA and
 
 <div align="center">
 
-<a href="https://github.com/amanbansal-cllg/LEETCODE"><img src="assets/leetcode.svg" width="49%" alt="LeetCode in C++: 43 problems solved" /></a>
+<a href="https://github.com/amanbansal-cllg/LEETCODE"><img src="assets/leetcode.svg" width="49%" alt="LeetCode in C++: 44 problems solved" /></a>
 <a href="https://github.com/amanbansal-cllg/TensorTonic-Solutions"><img src="assets/tensortonic.svg" width="49%" alt="TensorTonic: 3 ML building blocks written from scratch in NumPy" /></a>
 
 <sub>These two cards count for themselves. They refresh every day from the repos.</sub>
@@ -77,7 +77,7 @@ Built with [YashBansal26](https://github.com/YashBansal26). My part: the EDA and
 
 <img src="assets/sec-array.svg" width="100%" alt="Solar array" />
 
-<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 83 contributions in the last year" /></div>
+<div align="center"><img src="assets/array.svg" width="100%" alt="My contribution year drawn as a solar panel array: 87 contributions in the last year" /></div>
 
 <details>
 <summary><b>Plain-text version</b></summary>
@@ -87,7 +87,7 @@ Built with [YashBansal26](https://github.com/YashBansal26). My part: the EDA and
 - **Focus:** MLOps, forecasting and data quality.
 - **Now:** Ops lead on [Rooftop Solar Energy Forecasting](https://github.com/amanbansal-cllg/G120_MP003_Rooftop-Solar-Energy-Lucknow-), a team MLOps project.
 - **Also built:** the ML service of [JanCare-AI](https://github.com/amanbansal-cllg/JanCare-AI), and the EDA, models and report of [Hospital OPD Demand Forecasting](https://github.com/amanbansal-cllg/Hospital-OPD-Time-Series-Analysis), both with YashBansal26.
-- **Practice:** [43 LeetCode problems in C++](https://github.com/amanbansal-cllg/LEETCODE) and [3 ML building blocks from scratch](https://github.com/amanbansal-cllg/TensorTonic-Solutions).
+- **Practice:** [44 LeetCode problems in C++](https://github.com/amanbansal-cllg/LEETCODE) and [3 ML building blocks from scratch](https://github.com/amanbansal-cllg/TensorTonic-Solutions).
 - **Tools:** Python, C++, NumPy, pandas, Jupyter, scikit-learn, XGBoost, PyTorch, statsmodels, Prophet, MLflow, FastAPI, DVC, pytest, GitHub Actions, Git, Docker, Kubernetes.
 
 </details>
