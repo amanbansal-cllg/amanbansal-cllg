@@ -1870,5 +1870,43 @@
    "dot-product",
    "matrix-transpose"
   ]
- }
+ },
+ "projects": [
+  {
+   "name": "Grounded-Wings-",
+   "pushed": "2026-12-29T12:19:58Z",
+   "created": "2026-12-29T12:14:56Z",
+   "description": "A detailed report about Rise and Fall of Indian Aviation Sector",
+   "language": "Python",
+   "stars": 0,
+   "topics": []
+  },
+  {
+   "name": "Hospital-OPD-Time-Series-Analysis",
+   "pushed": "2026-12-12T14:38:21Z",
+   "created": "2026-12-28T14:41:33Z",
+   "description": "",
+   "language": "",
+   "stars": 0,
+   "topics": []
+  },
+  {
+   "name": "JanCare-AI",
+   "pushed": "2026-12-01T19:23:02Z",
+   "created": "2026-12-28T14:55:41Z",
+   "description": "",
+   "language": "",
+   "stars": 0,
+   "topics": []
+  },
+  {
+   "name": "G120_MP003_Rooftop-Solar-Energy-Lucknow-",
+   "pushed": "2026-11-23T18:43:44Z",
+   "created": "2026-11-23T18:40:20Z",
+   "description": "SCSE3040 MLOps mini project \u2014 MP003 Rooftop Solar Energy (Lucknow)",
+   "language": "Python",
+   "stars": 0,
+   "topics": []
+  }
+ ]
 }

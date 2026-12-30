@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Rebuild images and README
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/build_profile.py
       - name: Commit if anything changed
         run: |
